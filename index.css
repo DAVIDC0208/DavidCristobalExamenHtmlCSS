@@ -22,39 +22,48 @@ button {
 section {
   padding: 68px;
 }
-header{
-    width: 340px;
+header {
+  width: 340px;
 }
-footer{
-    width: 340px;
+footer {
+  width: 340px;
 }
-ul{
-    gap: ;
-    justify-content: space-between;
-    display: flex;
-    padding-right: 15px;
-    padding-bottom: 15px;
+ul {
+  gap:;
+  justify-content: space-between;
+  display: flex;
+  padding-right: 15px;
+  padding-bottom: 15px;
 }
-.tamañoImgLogo{
-    width: 160px;
+.tamañoImgLogo {
+  width: 160px;
 }
-.tamañoSVG{
-    width: 19px;
+.tamañoSVG {
+  width: 19px;
 }
-.tamañoHero{
-    width: 240px;
+.tamañoHero {
+  width: 240px;
 }
 .colorHeader {
   background-color: #181724;
 }
-.colorFooter{
-    background-color: #181724;
+.colorFooter {
+  background-color: #181724;
 }
 .colorFondo {
   background-color: #f5f4ee;
 }
+.colorFormulario{
+    background-color: #E7E3FA;
+}
 .blanco {
   background-color: #ffffff;
+}
+.blancoLetras{
+    color: #ffffff;
+}
+.negroLetras{
+    color: black;
 }
 .colorTextoSecundario {
   background-color: #646271;
@@ -65,11 +74,11 @@ ul{
 .colorBordes {
   background-color: #d9d8d1;
 }
-.colorLetrasVerdes{
-    color: #caff52;
+.colorLetrasVerdes {
+  color: #caff52;
 }
-.colorDivVerde{
-    background-color: #caff52
+.colorDivVerde {
+  background-color: #caff52;
 }
 .radioFotos {
   border-radius: 12px;
@@ -82,23 +91,24 @@ ul{
   list-style: none;
   color: #ffffff;
 }
-.imgPresentacion{
-    z-index: 1;
-    object-fit: cover;
+.imgPresentacion {
+  z-index: 1;
+  object-fit: cover;
 }
-.botonNova{
-    object-fit: contain;
-    z-index: 2;
-    position: absolute
-    top: -25px;
-    left: 85px;
+.bordesFormulario{
+    border:;
 }
-.contenedorImg{
-    position: relative;
+.botonNova {
+  object-fit: contain;
+  z-index: 2;
+  position: absolute;
 }
-@media (min-width: 1200px){
-body{
+.contenedorImg {
+  position: relative;
+}
+@media (min-width: 1200px) {
+  body {
     font-family: Arial, Helvetica, sans-serif;
     width: 1440px;
-}
+  }
 }
